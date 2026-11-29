@@ -7,6 +7,23 @@
 
 Note: the AWS lab environment is temporary and may be offline during review. The submitted screenshots (address bar visible) show the Movie List and the /movies JSON served from the EKS cluster.
 
+### Screenshots (address bar visible)
+
+**Frontend: Movie List and Movie Details**
+![Frontend](screenshots/1-frontend-movie-list.png)
+
+**Backend: /movies JSON**
+![Backend](screenshots/2-backend-movies-json.png)
+
+**All four workflows green**
+![Actions](screenshots/3-actions-all-green.png)
+
+**Backend CD: printed LoadBalancer URL**
+![Backend CD](screenshots/4-backend-cd-url.png)
+
+**Frontend CD: printed LoadBalancer URL**
+![Frontend CD](screenshots/5-frontend-cd-url.png)
+
 # Movie Picture Pipeline
 
 You've been brought on as the DevOps resource for a development team that manages a web application that is a catalog of Movie Picture movies. They're in dire need of automating their development workflows in hopes of accelerating their release cycle. They'd like to use Github Actions to automate testing, building and deploying their applications to an existing Kubernetes cluster.
