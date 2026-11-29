@@ -1,3 +1,12 @@
+## Submission
+
+- Repository: https://github.com/JMR-Madhab/cd12354-Movie-Picture-Pipeline
+- Workflow runs: https://github.com/JMR-Madhab/cd12354-Movie-Picture-Pipeline/actions
+- Frontend URL: http://afbb3625481214cfe88fd529a8636459-1387678603.us-east-1.elb.amazonaws.com/
+- Backend URL: http://a8bbb7cecbae346b2a457c4598ab9d1a-516753816.us-east-1.elb.amazonaws.com/movies
+
+Note: the AWS lab environment is temporary and may be offline during review. The submitted screenshots (address bar visible) show the Movie List and the /movies JSON served from the EKS cluster.
+
 # Movie Picture Pipeline
 
 You've been brought on as the DevOps resource for a development team that manages a web application that is a catalog of Movie Picture movies. They're in dire need of automating their development workflows in hopes of accelerating their release cycle. They'd like to use Github Actions to automate testing, building and deploying their applications to an existing Kubernetes cluster.
